@@ -6,3 +6,7 @@ python-dotenv
 pypdf
 sentence-transformers
 pinecone
+pymupdf
+PyJWT
+sqlalchemy
+psycopg2-binary

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luminal Scholar | The Ethereal Archive</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface": "#dee5ff",
+              "secondary": "#53ddfc",
+              "on-tertiary-container": "#4c2e6d",
+              "outline": "#6d758c",
+              "outline-variant": "#40485d",
+              "primary-container": "#ae8dff",
+              "on-primary-fixed-variant": "#370086",
+              "tertiary-fixed": "#d6b2fc",
+              "surface-container-lowest": "#000000",
+              "surface-container": "#0f1930",
+              "surface-variant": "#192540",
+              "primary-fixed": "#ae8dff",
+              "on-background": "#dee5ff",
+              "surface-container-high": "#141f38",
+              "on-secondary": "#004b58",
+              "on-primary-fixed": "#000000",
+              "surface-tint": "#ba9eff",
+              "on-tertiary-fixed": "#361757",
+              "secondary-fixed-dim": "#48d4f3",
+              "inverse-on-surface": "#4d556b",
+              "surface-bright": "#1f2b49",
+              "on-secondary-fixed-variant": "#005969",
+              "on-error": "#490013",
+              "error-dim": "#d73357",
+              "on-tertiary-fixed-variant": "#553777",
+              "inverse-primary": "#6e3bd7",
+              "on-tertiary": "#553777",
+              "on-primary": "#39008c",
+              "error-container": "#a70138",
+              "tertiary-container": "#d6b2fc",
+              "primary-dim": "#8455ef",
+              "surface-container-low": "#091328",
+              "surface": "#060e20",
+              "error": "#ff6e84",
+              "surface-dim": "#060e20",
+              "primary": "#ba9eff",
+              "inverse-surface": "#faf8ff",
+              "tertiary-fixed-dim": "#c8a5ed",
+              "background": "#060e20",
+              "on-primary-container": "#2b006e",
+              "secondary-fixed": "#65e1ff",
+              "secondary-dim": "#40ceed",
+              "on-secondary-container": "#ecfaff",
+              "tertiary-dim": "#c8a5ed",
+              "on-surface-variant": "#a3aac4",
+              "secondary-container": "#00687a",
+              "tertiary": "#e1c3ff",
+              "surface-container-highest": "#192540",
+              "primary-fixed-dim": "#a27cff",
+              "on-secondary-fixed": "#003a45",
+              "on-error-container": "#ffb2b9"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        backdrop-filter: blur(12px);
+        background: rgba(25, 37, 64, 0.4);
+      }
+      .bg-grid-pattern {
+        background-image: radial-gradient(circle at 1px 1px, rgba(186, 158, 255, 0.05) 1px, transparent 0);
+        background-size: 40px 40px;
+      }
+      .glow-orb {
+        filter: blur(80px);
+        opacity: 0.15;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/60 dark:bg-[#060e20]/60 backdrop-blur-xl border-b border-white/10 dark:border-[#ba9eff]/10 shadow-xl shadow-indigo-500/5">
+<nav class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-indigo-500 dark:text-[#ba9eff] font-headline">Luminal Scholar</div>
+<div class="hidden md:flex items-center gap-8 font-headline font-semibold tracking-tight">
+<a class="text-slate-600 dark:text-[#dee5ff]/70 hover:text-indigo-500 dark:hover:text-[#ba9eff] transition-colors duration-300" href="#">Research</a>
+<a class="text-slate-600 dark:text-[#dee5ff]/70 hover:text-indigo-500 dark:hover:text-[#ba9eff] transition-colors duration-300" href="#">Library</a>
+<a class="text-slate-600 dark:text-[#dee5ff]/70 hover:text-indigo-500 dark:hover:text-[#ba9eff] transition-colors duration-300" href="#">AI Insights</a>
+<a class="text-slate-600 dark:text-[#dee5ff]/70 hover:text-indigo-500 dark:hover:text-[#ba9eff] transition-colors duration-300" href="#">Pricing</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-slate-600 dark:text-[#dee5ff]/70 hover:text-indigo-500" data-icon="account_circle">account_circle</button>
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary-container px-6 py-2 rounded-md font-semibold scale-95 active:scale-90 transition-transform shadow-[0_0_15px_rgba(186,158,255,0.3)]">Try Now</button>
+</div>
+</nav>
+</header>
+<main class="relative pt-32 overflow-hidden bg-grid-pattern">
+<!-- Floating Decorative Orbs -->
+<div class="absolute top-20 -left-20 w-96 h-96 bg-primary glow-orb rounded-full"></div>
+<div class="absolute top-1/2 -right-20 w-[500px] h-[500px] bg-secondary glow-orb rounded-full"></div>
+<!-- Hero Section -->
+<section class="relative z-10 max-w-7xl mx-auto px-6 text-center py-20 lg:py-32">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-outline-variant bg-surface-container-low text-secondary text-sm font-medium mb-8">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+                New: Multimodal Paper Analysis
+            </div>
+<h1 class="text-6xl md:text-8xl font-headline font-extrabold tracking-tighter text-on-surface mb-6 leading-tight">
+                Research <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Assistant</span>
+</h1>
+<p class="max-w-2xl mx-auto text-xl text-on-surface-variant font-body mb-12 leading-relaxed">
+                Your AI-powered companion for exploring, analyzing, and understanding research papers. Synthesize complex data into actionable insights in seconds.
+            </p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+<button class="group relative px-10 py-4 bg-gradient-to-r from-primary to-primary-dim rounded-xl font-bold text-lg text-on-primary-container shadow-2xl shadow-primary/20 transition-all hover:scale-105 active:scale-95">
+                    Try Now
+                    <span class="absolute inset-0 rounded-xl bg-white/20 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+</button>
+<button class="px-10 py-4 glass-card border border-outline-variant rounded-xl font-bold text-lg text-on-surface hover:bg-surface-bright transition-all">
+                    View Demo
+                </button>
+</div>
+<!-- Dashboard Preview -->
+<div class="mt-24 relative group">
+<div class="absolute -inset-4 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-3xl blur-2xl group-hover:opacity-40 transition-opacity"></div>
+<div class="relative rounded-2xl border border-white/10 overflow-hidden shadow-2xl aspect-video bg-surface-container-low">
+<img alt="Research Interface" class="w-full h-full object-cover opacity-80" data-alt="Futuristic dark UI dashboard for research paper analysis with glowing data visualizations, purple and blue gradients, and translucent cards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2ANMB7w915_NsQo_DE6Xp9RCQVI1wPrgoh0qr5MSoYLSjpbux2rf4uMMvZKwJPN1Hjql8eBky5PrxwpC1AXJa67LBudlx09HLhAjiG9kpZRln8YXe12F92Mf3lwXE5-2M3wZEf1EsGk4nI1f90i5kswgx9tR9r96x-e3WTZ_XMffP2-jVaxHEn1WOFwwGTrJwKVI3M6oStEFNiXRolP2FnYUfL-GQLh9SV6MSL6QO7YyRfUnX13-ssvqO_0NgY4DxxN_2uk4e-vpJ"/>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="relative z-10 max-w-7xl mx-auto px-6 py-32">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-headline font-bold text-on-surface mb-4">Elevate Your Research</h2>
+<div class="w-24 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1: Upload & Analyze -->
+<div class="glass-card group p-8 rounded-2xl border border-white/5 hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="upload_file">upload_file</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-on-surface mb-4">Upload &amp; Analyze</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                        Instantly process PDFs, journals, and massive datasets. Our AI extracts core arguments and methodologies automatically.
+                    </p>
+</div>
+<!-- Card 2: Ask Questions -->
+<div class="glass-card group p-8 rounded-2xl border border-white/5 hover:border-secondary/50 transition-all duration-500 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-secondary to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-14 h-14 rounded-xl bg-secondary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="forum">forum</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-on-surface mb-4">Ask Questions</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                        Interact with your research. Ask deep technical questions and receive cited answers directly from the text source.
+                    </p>
+</div>
+<!-- Card 3: Save Sessions -->
+<div class="glass-card group p-8 rounded-2xl border border-white/5 hover:border-tertiary-fixed/50 transition-all duration-500 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-tertiary-fixed to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-14 h-14 rounded-xl bg-tertiary-fixed/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary-fixed text-3xl" data-icon="cloud_sync">cloud_sync</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-on-surface mb-4">Save Sessions</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                        Sync your findings across all devices. Build a personal archive of structured insights that stays with you forever.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Feature Highlight: The AI Core -->
+<section class="relative z-10 max-w-7xl mx-auto px-6 py-32 overflow-hidden">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="lg:w-1/2">
+<h2 class="text-4xl md:text-5xl font-headline font-bold text-on-surface mb-8 leading-tight">
+                        Synthesis of Human Intellect and AI Precision
+                    </h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="mt-1 w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check">check</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Citation-first accuracy</h4>
+<p class="text-on-surface-variant">Every AI response is backed by direct quotes and page references.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="mt-1 w-6 h-6 rounded-full bg-secondary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="check">check</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Real-time collaboration</h4>
+<p class="text-on-surface-variant">Share your research workspace with peers for collective intelligence.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative">
+<div class="absolute -inset-1 bg-gradient-to-tr from-primary to-secondary rounded-2xl blur opacity-30"></div>
+<div class="relative bg-surface-container rounded-2xl p-4 border border-white/10">
+<img alt="AI Core Analysis" class="rounded-xl w-full h-full object-cover" data-alt="Abstract artistic visualization of neural networks and data flow in shades of purple, cyan, and deep indigo with ethereal glowing particles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPVGdo-a7nMWkjZYshX8WmgZycslxPFp3N-u3XiYgGUaTYbHMXm03bw3RL70HH91S52MvWYgldVu06ThUkS2KH6Xm1-tCeuPcwZIbJQlY1-PXw2I2NZeHkcGYGO9OJEADMFf2SY7L7PXtNhguIM4EiAT1VxUxOosHL8auP612o-_a28Yis3XXZDWFbQ-wpBj2V7ByCm9E6jsBXmfndDi6coo6z05RzUa3_sEXlN-RVuqz7jGQe9Y6GLu6TI_QHeC2LT05OeAj0p_3V"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative z-10 max-w-5xl mx-auto px-6 py-32 text-center">
+<div class="glass-card p-12 lg:p-20 rounded-3xl border border-white/5 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 glow-orb"></div>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-on-surface mb-6">Ready to expand your archive?</h2>
+<p class="text-on-surface-variant text-xl mb-10 max-w-xl mx-auto">Join 10,000+ researchers using Luminal Scholar to accelerate their breakthroughs.</p>
+<button class="bg-gradient-to-r from-primary to-primary-dim px-12 py-5 rounded-xl text-xl font-bold text-on-primary-container shadow-2xl hover:scale-105 transition-transform">Get Started Free</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#060e20] dark:bg-[#060e20] w-full py-12 border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-6">
+<div class="flex flex-col gap-2">
+<div class="text-lg font-bold text-indigo-500 dark:text-[#ba9eff] font-headline">Luminal Scholar</div>
+<p class="text-slate-500 dark:text-[#dee5ff]/50 text-sm tracking-wide font-body">© 2024 Luminal Scholar. The Ethereal Archive.</p>
+</div>
+<div class="flex gap-8 font-body text-sm tracking-wide">
+<a class="text-slate-500 dark:text-[#dee5ff]/50 hover:text-white dark:hover:text-[#dee5ff] transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-[#dee5ff]/50 hover:text-white dark:hover:text-[#dee5ff] transition-all opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-[#dee5ff]/50 hover:text-white dark:hover:text-[#dee5ff] transition-all opacity-80 hover:opacity-100" href="#">Documentation</a>
+<a class="text-slate-500 dark:text-[#dee5ff]/50 hover:text-white dark:hover:text-[#dee5ff] transition-all opacity-80 hover:opacity-100" href="#">Support</a>
+</div>
+</div>
+</footer>
+</body></html>
