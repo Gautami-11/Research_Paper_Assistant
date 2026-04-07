@@ -1,6 +1,19 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { GoogleOAuthProvider } from '@react-oauth/google';
+import { Manrope, Inter } from 'next/font/google';
+
+const manrope = Manrope({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-manrope',
+});
+
+const inter = Inter({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-inter',
+});
 
 export const metadata: Metadata = {
   title: 'Research Assistant',
@@ -13,8 +26,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body>
+    <html lang="en" className={`${manrope.variable} ${inter.variable}`}>
+      <body className="overflow-hidden bg-[#0A0118] text-white">
         <GoogleOAuthProvider clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID || ""}>
           {children}
         </GoogleOAuthProvider>

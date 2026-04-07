@@ -3,10 +3,11 @@ uvicorn
 python-multipart
 requests
 python-dotenv
-pypdf
+pydantic
 sentence-transformers
 pinecone
 pymupdf
 PyJWT
 sqlalchemy
 psycopg2-binary
+groq
